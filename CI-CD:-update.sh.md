@@ -1,4 +1,4 @@
-## **update.sh - Documentation and Guide**
+##  **update.sh - Documentation and Guide**
 
 ### **1. Description**
 The **update.sh** script is designed to automate version updates for an application managed by a remote API. It follows these steps:
