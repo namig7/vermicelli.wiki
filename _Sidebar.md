@@ -11,3 +11,4 @@
 - [Documentation](https://namig7.github.io/vermicelli/docs.html)
 - [Docker Hub](https://hub.docker.com/r/namigg/vermicelli)
 - [Releases](https://github.com/namig7/vermicelli/releases)
+- [Mockaroni](https://github.com/namig7/mockaroni), fake deployments for testing
